@@ -1,4 +1,4 @@
-# cipa
+# cipa-publications
 
 Shared root namespace for CIPA documents.
 
@@ -8,8 +8,8 @@ Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence),
 
 ## Install
 
-- `.package(url: "https://github.com/rule-codes/cipa", branch: "main")`
-- `.product(name: "CIPA", package: "cipa")`
+- `.package(url: "https://github.com/rule-codes/cipa-publications", branch: "main")`
+- `.product(name: "CIPA", package: "cipa-publications")`
 
 ## Products
 
