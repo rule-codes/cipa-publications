@@ -1,5 +1,7 @@
 # cipa-publications
 
+Not affiliated with, endorsed by or certified by CIPA.
+
 Shared root namespace for CIPA documents.
 
 Class: standard.
